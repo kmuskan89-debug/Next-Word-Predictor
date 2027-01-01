@@ -136,7 +136,7 @@ textarea {
 def load_assets():
 
     model = tf.keras.models.load_model(
-        "model.h5",
+        "lstm_model.h5",
         compile=False
     )
 
